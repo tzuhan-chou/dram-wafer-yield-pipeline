@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# 專案自己的
+data/
+reports/
+spark-warehouse/
+metastore_db/
+derby.log
+logs/
